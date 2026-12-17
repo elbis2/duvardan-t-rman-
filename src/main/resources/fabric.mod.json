@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "duvartirmanis",
+  "version": "1.0.0",
+  "name": "Duvar Tirmanis",
+  "environment": "client",
+  "entrypoints": { "client": ["com.hakan.duvar.DuvarTirmanis"] },
+  "depends": { "fabricloader": ">=0.17.0", "minecraft": "1.21.11", "fabric-api": "*" }
+}
